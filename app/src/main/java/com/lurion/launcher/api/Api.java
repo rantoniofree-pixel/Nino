@@ -17,7 +17,7 @@ public class Api {
     public static final String STORAGE_ROOT = "/storage/emulated/0/Android/data/com.nexion.online/files";
     public static final String GAME_CACHE_PATH = STORAGE_ROOT + "/";
     public static final String GAME_INSTALL_PATH = GAME_CACHE_PATH + "downloand/";
-    public static final String GAME_TEXDB_PATH = GAME_CACHE_PATH + "texdb/";
+    public static final String GAME_TEXDB_PATH = GAME_INSTALL_PATH + "texdb/";
 
     public static final String FTEAM_FILE = GAME_CACHE_PATH + "fteam.txt";
     public static final String VERSION_FILE = GAME_CACHE_PATH + "version.txt";
