@@ -1,0 +1,29 @@
+BRASIL NOVA VIDA RP - INTEGRACAO RIO RISE
+================================================
+
+Mapa: rio_novo
+Origem: pacote com.riorise.game enviado pelo usuario.
+Destino no armazenamento do jogo:
+Android/data/com.nexion.online/files/downloand/
+
+O launcher baixa o ZIP do Google Drive configurado em Api.GAME_CACHE_ZIP.
+Durante a extracao, somente com.riorise.game/files/rio_novo/ e copiado,
+remapeado para downloand/. Os recursos hard_tutorial sao ignorados.
+
+Validacao feita no codigo:
+- downloand/data/gta.dat
+- downloand/texdb/
+
+IMPORTANTE:
+O link do Drive precisa estar compartilhado como "Qualquer pessoa com o link".
+A compatibilidade final do mapa com o motor nativo precisa ser testada no aparelho.
+A compilacao APK ainda deve ser executada no AndroidIDE.
+
+
+REQUISITOS DE COMPILACAO
+-----------------------
+- Java/JDK 17 (o Android Gradle Plugin 8.6.1 e o Crashlytics Gradle 3.0.2 exigem Java 17).
+- Gradle Wrapper 8.9 (incluido).
+- Android SDK Platform 35 e Build Tools 35.0.0.
+- NDK 26.2.11394342 e CMake conforme app/build.gradle.
+- Nao incluir local.properties no pacote: o caminho do SDK varia por aparelho/IDE.
